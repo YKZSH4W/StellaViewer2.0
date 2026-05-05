@@ -41,10 +41,10 @@
 
 ---
 
-## 2. Estructura de Carpetas
+## 2. Estructura del frontend
 
 ```
-spectralview/
+fronted/
 ├── index.html                  # HTML raíz
 ├── package.json                # Dependencias del proyecto
 ├── vite.config.js              # Configuración de Vite
@@ -84,7 +84,7 @@ spectralview/
 
 ```bash
 # 1. Entra a la carpeta del proyecto
-cd spectralview
+cd frontend
 
 # 2. Instala las dependencias (solo la primera vez)
 npm install
